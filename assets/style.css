@@ -53,3 +53,13 @@ footer .links{margin-top:3rem}
 
 @media (max-width:760px){.stage{max-width:none}article,.cols{grid-template-columns:1fr}.go{flex-direction:row;flex-wrap:wrap;gap:1.25rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ch{transition:none}}
+
+.jobs,.certs{list-style:none}
+.jobs li{display:grid;grid-template-columns:minmax(12rem,1fr) 3fr;gap:.5rem 2.5rem;padding-block:2rem;border-top:1px solid #c6cbe0}
+.jobs h3{font-size:1.45rem}
+.jobs div{max-width:40rem}
+.when{font-weight:700;color:var(--blue)}
+.sub{font-size:1.8rem;margin:3rem 0 1.5rem}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.5rem 2.5rem}
+.certs span{display:block;color:var(--mute);font-size:.95rem}
+@media (max-width:760px){.jobs li{grid-template-columns:1fr}}
