@@ -1,6 +1,6 @@
 // Book-flip direction and arrow-key page turning. Loaded in <head> so it runs before the first paint.
 (() => {
-  const order = ['index.html', 'work.html', 'experience.html', 'about.html', 'contact.html'];
+  const order = ['index.html', 'work.html', 'experience.html', 'certificates.html', 'about.html', 'contact.html'];
   const at = url => {
     const name = new URL(url).pathname.split('/').pop().replace(/\.html$/, '') || 'index';
     return order.indexOf(`${name}.html`);
