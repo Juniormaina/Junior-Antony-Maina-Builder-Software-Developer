@@ -4,153 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Junior Antony Maina, forward deployed engineer in Nairobi</title>
-<meta name="description" content="Portfolio of Junior Antony Maina (Zangiff): software for waste collection, assistive devices, farming advice, property escrow and more.">
-<link rel="preload" href="assets/fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="Portfolio of Junior Antony Maina (Zangiff), forward deployed engineer in Nairobi.">
+<link rel="preload" href="assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/turn.js"></script>
+<script src="assets/effects.js" defer></script>
 </head>
 <body>
-<header class="hero" id="top">
-  <nav aria-label="Main">
-    <a class="name" href="#top">Zangiff</a>
-    <span class="links"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></span>
-  </nav>
-
-  <div class="stage">
-    <h1>I build technology that solves overlooked problems.</h1>
-    <p class="intro">I'm Junior Antony Maina, a forward deployed engineer in Nairobi, making offline-first tools for health, farming and education.</p>
-    <button type="button" id="lights" aria-pressed="false" hidden>Turn the lights on</button>
-  </div>
-
-  <ul class="found" aria-label="Problems I've worked on">
-    <li><a href="#smart-bin">The bin is already overflowing.</a></li>
-    <li><a href="#accessloop">The wheelchair exists, but who has it?</a></li>
-    <li><a href="#fikaai">The farm has no signal.</a></li>
-    <li><a href="#blockacre">Where did the building money go?</a></li>
-    <li><a href="#studio">I have an idea but can't write a contract.</a></li>
-    <li><a href="#sauti">I can read English. Speaking it is harder.</a></li>
-  </ul>
-</header>
-
+<nav class="top" aria-label="Main">
+  <a class="ring" href="index.html" aria-label="Zangiff, home"></a>
+  <div class="pills"><a href="index.html" aria-current="page">Home</a><a href="work.html">Work</a><a href="experience.html">Experience</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+  <a class="button small" href="mailto:zangiffk@gmail.com">Email me</a>
+</nav>
 <main>
-  <section id="work" aria-labelledby="work-h">
-    <h2 id="work-h">Work</h2>
-
-    <article id="b-media">
-      <h3>B-Media 99.9 FM</h3>
-      <div><p>Website for a community radio station in Nairobi and its Vuka Awards, with a live stream player and a programme schedule showing what is on air now and next.</p>
-      <p class="status">Client work. React, Vite and Tailwind.</p></div>
-      <p class="go"><a href="https://b-media-fm-flame.vercel.app">Open B-Media</a></p>
-    </article>
-
-    <article id="fikaai">
-      <h3>FikaAI</h3>
-      <div><p>Farm guidance that keeps working offline, in English and Kiswahili, with SMS and USSD simulators for basic phones.</p>
-      <p class="status">Prototype using a demo advisory library.</p></div>
-      <p class="go"><a href="https://fikaai.onrender.com">Open FikaAI</a><a href="https://github.com/Juniormaina/FikaAI">FikaAI code</a></p>
-    </article>
-
-    <article id="moyowell">
-      <h3>MOYOWELL</h3>
-      <div><p>A mental health well-being app, tuned to load quickly on low-end phones.</p>
-      <p class="status">Live, with a demo login. TypeScript.</p></div>
-      <p class="go"><a href="https://moyowell.vercel.app">Open MOYOWELL</a><a href="https://github.com/Juniormaina/MOYOWELL">MOYOWELL code</a></p>
-    </article>
-
-    <article id="sauti">
-      <h3>SAUTI</h3>
-      <div><p>A voice-first English learning platform for every age group, with pronunciation coaching and portals for parents and teachers.</p>
-      <p class="status">React, Express, PostgreSQL and Gemini.</p></div>
-      <p class="go"><a href="https://sauti-eta.vercel.app">Open SAUTI</a><a href="https://github.com/Juniormaina/Sauti">SAUTI code</a></p>
-    </article>
-
-    <article id="aura">
-      <h3>Aura Health</h3>
-      <div><p>A gamified health product that uses streaks and rewards to help healthy habits stick.</p>
-      <p class="status">Live. TypeScript.</p></div>
-      <p class="go"><a href="https://aurahealth.co.ke">Open Aura Health</a></p>
-    </article>
-
-    <article id="accessloop">
-      <h3>AccessLoop</h3>
-      <div><p>A network connecting people with disabilities to assistive devices, verified suppliers, hospitals, NGOs and repair technicians.</p>
-      <p class="status">React and NestJS, with role-based dashboards.</p></div>
-      <p class="go"><a href="https://accessloop-client.onrender.com/">Open AccessLoop</a><a href="https://github.com/Juniormaina/Access-Loops">AccessLoop code</a></p>
-    </article>
-
-    <article id="smart-bin">
-      <h3>Smart Bin</h3>
-      <div><p>Waste monitoring and collection tracking for Kenyan communities. Bins report fill levels, residents report problems and collectors record each pickup with proof.</p>
-      <p class="status">Prototype running on sample data.</p></div>
-      <p class="go"><a href="https://github.com/Juniormaina/smart-bin">Smart Bin code</a></p>
-    </article>
-
-    <article id="blockacre">
-      <h3>BlockAcre × PRIVIUM</h3>
-      <div><p>Fractional coastal Kenyan property on Avalanche. Construction money is released milestone by milestone, checked by an AI auditor and a human guardian.</p>
-      <p class="status">Testnet only. Not a registered land title.</p></div>
-      <p class="go"><a href="https://github.com/Juniormaina/PRIVIUM">BlockAcre code</a></p>
-    </article>
-
-    <article id="studio">
-      <h3>Jr.'s Studio</h3>
-      <div><p>Describe a smart contract in English or Kiswahili, understand what it does, then deploy it to Avalanche without writing code.</p>
-      <p class="status">Fuji testnet only. AI-written contracts are unaudited.</p></div>
-      <p class="go"><a href="https://github.com/Juniormaina/JR.-S-STUDIO">Jr.'s Studio code</a></p>
-    </article>
-
-    <article id="echoes">
-      <h3>Echoes of the Baobab</h3>
-      <div><p>An African-themed game built around storytelling, game loops and performance.</p>
-      <p class="status">Live. TypeScript.</p></div>
-      <p class="go"><a href="https://echoes-of-the-baobab.vercel.app">Play the game</a><a href="https://github.com/Juniormaina/Echoes-of-the-Baobab">Game code</a></p>
-    </article>
-  </section>
-
-  <section id="experience" aria-labelledby="exp-h">
-    <h2 id="exp-h">Experience</h2>
-    <ol class="jobs">
-      <li><p class="when">May 2024 to now</p><div><h3>AI and workflow automation specialist, systems consultant</h3><p class="status">Freelance and client services, Nairobi</p><p>Building and improving client SaaS and CRM products, automations and AI features with OpenAI APIs, Zapier, Make.com, n8n and GoHighLevel.</p></div></li>
-      <li><p class="when">Sep 2020 to Apr 2024</p><div><h3>Freelance digital and administrative services lead</h3><p class="status">Self-employed, Nairobi</p><p>Delivered digital products end to end, from scoping to deployment, training and support.</p></div></li>
-      <li><p class="when">Feb 2015 to Jul 2020</p><div><h3>Court data statistician</h3><p class="status">Meru Law Courts, Judiciary of Kenya</p><p>Managed high-volume court data, improved its quality and built Power BI and Excel dashboards for management.</p></div></li>
-      <li><p class="when">Oct 2008 to Jan 2015</p><div><h3>Clerical officer</h3><p class="status">Eldoret Law Courts, Judiciary of Kenya</p><p>Supported case tracking, filing and legal correspondence.</p></div></li>
-    </ol>
-    <h2 class="sub">Certificates</h2>
-    <ul class="certs">
-      <li><strong>Artificial Intelligence Training</strong><span>ICT Authority Kenya with Pathways Technologies, 2026</span></li>
-      <li><strong>Avalanche Fundamentals</strong><span>Avalanche Academy, 2026</span></li>
-      <li><strong>Cybersecurity and Emerging Technologies Awareness</strong><span>ICT Authority Kenya and Cyber Shujaa, 2026</span></li>
-      <li><strong>Career Boost with Power BI, Excel and AI</strong><span>Exodus Experts, 2025</span></li>
-      <li><strong>Certificate in Cybersecurity</strong><span>Institute of Software Technology, 2025</span></li>
-      <li><strong>Clerical Officer's Proficiency</strong><span>Kenya School of Government, 2015</span></li>
-    </ul>
-  </section>
-
-  <section id="about" aria-labelledby="about-h">
-    <h2 id="about-h">About</h2>
-    <div class="cols">
-      <img class="photo" src="assets/junior.webp" width="800" height="982" alt="Junior Antony Maina in a black suit, arms crossed" loading="lazy">
-      <div>
-        <p>I'm a self-taught developer and forward deployed engineer with more than two years of building SaaS, CRM and workflow products for real clients, and shipping live AI products.</p>
-        <p>I turn ideas into working prototypes with Cursor, Claude Code, Replit and Vercel, then test, fix and improve the AI-generated code myself.</p>
-        <p>My focus is offline-first, people-centred AI products for health, agriculture and education in Kenya.</p>
-        <p>I'm also an open source contributor, and an enthusiast of AI, Bitcoin, blockchain and the Tor Project.</p>
-      </div>
-      <dl>
-        <dt>AI tools</dt><dd>Cursor, Claude Code, OpenAI APIs, ChatGPT, Codex, Replit, Lovable, prompt engineering</dd>
-        <dt>Product work</dt><dd>Product discovery, user stories, requirements, user feedback, prototyping</dd>
-        <dt>Building and integration</dt><dd>JavaScript, TypeScript, HTML/CSS, SQL, REST APIs, webhooks, SaaS and CRM integration, SSO</dd>
-        <dt>Automation and platforms</dt><dd>Zapier, Make.com, n8n, GoHighLevel, AccuLynx, Vercel, Render, GitHub, Google Workspace</dd>
-        <dt>Data and reporting</dt><dd>Power BI, advanced Excel, dashboards, statistical reporting</dd>
-      </dl>
-    </div>
-  </section>
+<div class="bento">
+<section class="card hero span8"><h1>I build technology that solves overlooked problems.</h1>
+<p class="lead">I'm Junior Antony Maina, a forward deployed engineer in Nairobi, making offline-first tools for health, farming and education.</p>
+<p class="actions"><a class="button" href="work.html">See my work</a><a class="button ghost" href="contact.html">Contact me</a></p></section>
+<section class="card portrait span4"><img src="assets/junior.webp" width="800" height="982" alt="Junior Antony Maina in a black suit, arms crossed"></section>
+<a class="card stat span3" href="https://github.com/Juniormaina"><strong>100+</strong><span>merged pull requests on GitHub, August to December 2026</span></a>
+<a class="card stat span3" href="work.html"><strong>10</strong><span>projects, from radio to farm advice</span></a>
+<a class="card stat span3" href="experience.html"><strong>2+</strong><span>years building products for real clients</span></a>
+<a class="card stat span3" href="experience.html"><strong>6</strong><span>certificates in AI, data and security</span></a>
+<section class="card span12"><h2>Problems I've worked on</h2><ul class="problems"><li><a href="work.html#smart-bin">The bin is already overflowing.</a></li><li><a href="work.html#accessloop">The wheelchair exists, but who has it?</a></li><li><a href="work.html#fikaai">The farm has no signal.</a></li><li><a href="work.html#blockacre">Where did the building money go?</a></li><li><a href="work.html#studio">I have an idea but can't write a contract.</a></li><li><a href="work.html#sauti">I can read English. Speaking it is harder.</a></li></ul></section>
+</div>
 </main>
-
-<footer id="contact">
-  <h2>Have an overlooked problem?</h2>
-  <p><a class="mail" href="mailto:zangiffk@gmail.com">zangiffk@gmail.com</a></p>
-  <p class="links"><a href="https://github.com/Juniormaina">GitHub</a><a href="https://www.linkedin.com/in/junior-maina-228354a0">LinkedIn</a></p>
-</footer>
-<script src="assets/effects.js" defer></script>
+<nav class="pager" aria-label="Turn the page"><span></span><a class="turn next" rel="next" href="work.html">Next: Work</a></nav>
 </body>
 </html>
