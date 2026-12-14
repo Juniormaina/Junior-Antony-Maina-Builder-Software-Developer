@@ -40,8 +40,6 @@ article:target{border-color:var(--orange);box-shadow:0 0 30px rgb(255 107 53/.3)
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
 .portrait{padding:0;min-height:22rem}
 .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
-.stat strong{display:block;font-size:3rem;line-height:1.1;font-weight:800;color:var(--orange);text-shadow:0 0 28px rgb(255 107 53/.45)}
-.stat span{color:var(--mute);font-size:.92rem}
 .problems{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(18rem,100%),1fr));gap:.75rem;margin-top:1rem}
 .problems a{display:block;height:100%;border:1px solid var(--line);border-left:3px solid var(--orange);border-radius:12px;padding:.8rem 1rem;text-decoration:none;background:var(--bg)}
 .problems a:hover{border-color:var(--orange)}
@@ -76,3 +74,16 @@ html[data-turn="back"]::view-transition-new(root){z-index:2;animation:leaf-in .9
 @keyframes leaf-out{from{transform:perspective(2400px) rotateY(0)}to{transform:perspective(2400px) rotateY(-105deg);filter:brightness(.45)}}
 @keyframes leaf-in{from{transform:perspective(2400px) rotateY(-105deg);filter:brightness(.45)}to{transform:perspective(2400px) rotateY(0)}}
 @keyframes under{from{opacity:1}to{opacity:1}}
+
+/* Flashlight: the home page stage */
+button.button{font:700 1rem Jakarta,system-ui,sans-serif;cursor:pointer}
+button.button[hidden]{display:none}
+.found{position:relative;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:.75rem;margin-top:2rem}
+.found a{display:flex;flex-direction:column;gap:.35rem;height:100%;padding:.8rem 1rem;border:1px solid var(--line);border-left:3px solid var(--orange);border-radius:12px;background:var(--bg);text-decoration:none}
+.found a:hover{border-color:var(--orange)}
+.found strong{color:var(--orange)}
+.stage.dark{background:#000}
+.stage.dark::before{opacity:1;background:radial-gradient(circle 13rem at var(--gx,75%) var(--gy,75%),rgb(255 180 110/.3),transparent 100%);transition:none}
+.stage.dark .found{-webkit-mask-image:radial-gradient(circle 11rem at var(--tx,20%) var(--ty,20%),#000 45%,transparent 100%);mask-image:radial-gradient(circle 11rem at var(--tx,20%) var(--ty,20%),#000 45%,transparent 100%)}
+.stage.dark .found:focus-within{-webkit-mask-image:none;mask-image:none}
+@media (max-width:600px){.stage h1{font-size:2rem}.stage .lead{font-size:1rem}.stage .found{margin-top:1.25rem}.stage .actions{order:1;margin-top:1.25rem}}
