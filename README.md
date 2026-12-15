@@ -12,6 +12,7 @@ I'm a builder and forward deployed engineer in Nairobi, Kenya. I take a problem 
 |---|---|---|---|
 | **B-Media 99.9 FM** | A community radio station needs a home online, with live listening and its programme schedule | Client work | [site](https://b-media-fm-flame.vercel.app) |
 | **FikaAI** | Farm advice has to work with a weak signal and on basic phones | Prototype | [app](https://fikaai.onrender.com) · [code](https://github.com/Juniormaina/FikaAI) |
+| **DivaCare** | Period tracking without handing your data to anyone | Live. Daya Africa FemTech Incubation with Bridge for Billions | [app](https://divacare.co.ke) |
 | **AccessLoop** | Assistive devices exist, but the people who need them can't find them | Team of three | [app](https://accessloop-client.onrender.com/) · [code](https://github.com/Juniormaina/Access-Loops) |
 | **Smart Bin** | Bins overflow before anyone comes to collect | Prototype on sample data | [code](https://github.com/Juniormaina/smart-bin) |
 | **SAUTI** | Reading English is easier than speaking it | Live | [app](https://sauti-eta.vercel.app) · [code](https://github.com/Juniormaina/Sauti) |
