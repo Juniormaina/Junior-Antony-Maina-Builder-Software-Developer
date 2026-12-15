@@ -46,7 +46,7 @@ I'm a builder and forward deployed engineer in Nairobi, Kenya. I take a problem 
 
 ## Background
 
-Before software, I spent nearly twelve years with the Judiciary of Kenya, as a clerical officer and then a court data statistician. Since 2020 I have delivered digital products and systems for clients as a freelancer.
+Before software, I spent nearly twelve years with the Judiciary of Kenya, as a clerical officer and then a court data statistician. Since 2020 I have worked as an independent product builder, making my own products and delivering systems for clients, and I now run DivaCare Kenya, a private period tracker.
 
 ## Hackathons and certificates
 
